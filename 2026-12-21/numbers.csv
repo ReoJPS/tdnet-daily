@@ -1,2 +1,5 @@
 code,name,time,category,period,doc_kind,standard,consolidated,fy_end,sales_mil,sales_yoy,op_mil,op_yoy,ord_mil,ord_yoy,net_mil,net_yoy,fc_label,fc_sales_mil,fc_op_mil,fc_ord_mil,fc_net_mil,fc_range,revised,div_revised,basis_note,note,error,title,xbrl_url
 8411,みずほ,08:45,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2027年3月期中間決算短信〔米国会計基準〕(連結）,
+2874,ヨコレイ,15:30,決算短信の訂正,,,,,,,,,,,,,,,,,,,,,,,添付だけの訂正（サマリーの数値は変わらない）,,（訂正・数値データ訂正）「2026年９月期」決算短信〔日本基準〕（連結）」の一部訂正について,https://www.release.tdnet.info/inbs/081220261214595990.zip
+3160,大光,15:30,決算短信,2Q,中間,日本基準,連結,2027-05-31,41185.0,8.7,-74.0,,-70.0,,-183.0,,今期予想,82800.0,150.0,110.0,-90.0,False,無,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,2027年5月期 第2四半期（中間期）決算短信〔日本基準〕（連結）,https://www.release.tdnet.info/inbs/081220261217598706.zip
+8894,ＲＥＶＯＬＵＴＩＯＮ,16:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,第三者委員会調査結果の開示時期変更、2026年10月期第３四半期決算短信及び2026年10月期決算短信の開示時期再変更、改善計画策定方針実施スケジュールの再々変更,
