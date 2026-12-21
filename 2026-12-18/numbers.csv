@@ -1,0 +1,13 @@
+code,name,time,category,period,doc_kind,standard,consolidated,fy_end,sales_mil,sales_yoy,op_mil,op_yoy,ord_mil,ord_yoy,net_mil,net_yoy,fc_label,fc_sales_mil,fc_op_mil,fc_ord_mil,fc_net_mil,fc_range,revised,div_revised,basis_note,note,error,title,xbrl_url
+181A,ＭＸ米債１－３ヘ無,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ米国国債１－３年上場投信（為替ヘッジなし） 決算短信（2026年11月期）,
+182A,ＭＸ米債２０超ヘ無,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ米国国債２０年超上場投信（為替ヘッジなし） 決算短信（2026年11月期）,
+183A,ＭＸ米債２０超ヘ有,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ米国国債２０年超上場投信（為替ヘッジあり） 決算短信（2026年11月期）,
+2517,ＭＸＳＪリートコア,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ Ｊリート・コア上場投信 決算短信（2026年11月期）,
+2560,ＭＸＳカーボン日本株,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳカーボン・エフィシェント日本株上場投信 決算短信（2026年11月期）,
+2838,ＭＸ米債７－１０ヘ無,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ米国国債７－１０年上場投信（為替ヘッジなし） 決算短信（2026年11月期）,
+2839,ＭＸ米債７－１０ヘ有,09:55,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,ＭＡＸＩＳ米国国債７－１０年上場投信（為替ヘッジあり） 決算短信（2026年11月期）,
+6905,コーセル,11:30,決算短信,2Q,中間,日本基準,連結,2027-05-20,16042.0,44.1,1494.0,,1227.0,947.5,2511.0,,今期予想,33500.0,3450.0,3260.0,4380.0,False,有,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,2027年５月期 第２四半期（中間期）決算短信〔日本基準〕（連結）,https://www.release.tdnet.info/inbs/081220261217598100.zip
+2315,ＣＡＩＣＡ　Ｄ,15:30,決算短信,通期,通期,日本基準,連結,2026-10-31,6237.0,20.1,69.0,-2.2,-50.0,,-144.0,,来期予想,6815.0,15.0,-87.0,-143.0,False,,,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,2026年10月期決算短信〔日本基準〕(連結),https://www.release.tdnet.info/inbs/081220261217598789.zip
+9419,ワイヤレスゲート,15:30,決算短信の訂正,2Q,中間,日本基準,連結,2026-12-31,5449.0,,252.0,,250.0,,163.0,,今期予想,11000.0,430.0,420.0,250.0,False,無,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,（訂正・数値データの訂正）2026年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ,https://www.release.tdnet.info/inbs/081220261217598669.zip
+9419,ワイヤレスゲート,15:30,決算短信の訂正,3Q,四半期,日本基準,連結,2026-12-31,8102.0,,239.0,,228.0,,146.0,,今期予想,11000.0,430.0,420.0,250.0,False,無,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,（訂正・数値データの訂正）2026年12月期 第3四半期決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ,https://www.release.tdnet.info/inbs/081220261217598713.zip
+3476,Ｒ－投資法人みらい,16:30,決算短信,通期,通期,日本基準,個別,2026-10-31,6367.0,4.3,2644.0,-13.8,2067.0,-19.7,2066.0,-19.7,来期予想,6904.0,3592.0,2839.0,2838.0,False,,,OperatingRevenuesREIT・OperatingIncome・OrdinaryIncome・NetIncome,,,2026年10月期 決算短信（ＲＥＩＴ）,https://www.release.tdnet.info/inbs/081220261218599513.zip
