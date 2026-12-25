@@ -1,7 +1,7 @@
 code,name,time,category,period,doc_kind,standard,consolidated,fy_end,sales_mil,sales_yoy,op_mil,op_yoy,ord_mil,ord_yoy,net_mil,net_yoy,fc_label,fc_sales_mil,fc_op_mil,fc_ord_mil,fc_net_mil,fc_range,revised,div_revised,basis_note,note,error,title,xbrl_url
 381A,ｉＦ米国債３５Ｈ無,11:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2026年11月期（2026年5月11日～2026年11月10日）決算短信,
 382A,ｉＦ米国債３５Ｈ有,11:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2026年11月期（2026年5月11日～2026年11月10日）決算短信,
-9334,アイビスＨＤ,11:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,,サマリーが無い,(数値データ追加)「2026年10月期決算短信〔日本基準〕(連結)」における数値データ(XBRL)について,https://www.release.tdnet.info/inbs/081220261223501945.zip
+9334,アイビスＨＤ,11:00,決算短信の訂正,,,,,,,,,,,,,,,,,,,,,,,添付だけの訂正（サマリーの数値は変わらない）,,(数値データ追加)「2026年10月期決算短信〔日本基準〕(連結)」における数値データ(XBRL)について,https://www.release.tdnet.info/inbs/081220261223501945.zip
 561A,Ｐ－マークスライフ,15:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2026年10月期 決算短信〔日本基準〕(連結),
 4465,ニイタカ,15:30,決算短信,2Q,中間,日本基準,連結,2027-05-31,12965.0,6.8,1231.0,7.6,1278.0,6.5,874.0,-4.2,今期予想,27300.0,2250.0,2350.0,1600.0,False,有,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,2027年５月期第２四半期（中間期）決算短信〔日本基準〕（連結）,https://www.release.tdnet.info/inbs/081220261224502674.zip
 4937,Ｇ－Ｗａｑｏｏ,15:30,決算短信の訂正,通期,通期,日本基準,連結,2026-09-30,2990.0,52.5,691.0,358.3,684.0,349.1,752.0,1606.4,来期予想,4151.0,880.0,870.0,521.0,False,,,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,(訂正・数値データ訂正)2026年9月期 決算短信〔日本基準〕(連結)の一部訂正について,https://www.release.tdnet.info/inbs/081220261224502692.zip
