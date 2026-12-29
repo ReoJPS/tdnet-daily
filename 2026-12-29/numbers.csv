@@ -1,0 +1,4 @@
+code,name,time,category,period,doc_kind,standard,consolidated,fy_end,sales_mil,sales_yoy,op_mil,op_yoy,ord_mil,ord_yoy,net_mil,net_yoy,fc_label,fc_sales_mil,fc_op_mil,fc_ord_mil,fc_net_mil,fc_range,revised,div_revised,basis_note,note,error,title,xbrl_url
+2011,Ｐｒｉｍｅ日本高配当,09:30,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2026年11月期 決算短信（2026年5月21日～2026年11月20日）,
+8306,三菱ＵＦＪ,10:00,決算短信,,,,,,,,,,,,,,,,,,,,,,,XBRL が付いていない,,2027年3月期 中間決算短信（連結）＜米国会計基準＞,
+2935,ピックルスＨＤ,15:50,決算短信,3Q,四半期,日本基準,連結,2027-02-28,31191.0,-2.0,1233.0,-32.4,1277.0,-31.8,849.0,-32.3,今期予想,40700.0,1275.0,1320.0,880.0,False,無,無,NetSales・OperatingIncome・OrdinaryIncome・ProfitAttributableToOwnersOfParent,,,2027年２月期 第３四半期決算短信〔日本基準〕（連結）,https://www.release.tdnet.info/inbs/081220261229504773.zip
